@@ -1,0 +1,10 @@
+giab-30x.alldifficultregions All difficult regions
+giab-30x.notinalldifficultregions Not in any difficult region
+giab-30x.lowmappabilityall Low mappability
+giab-30x.notinlowmappabilityall Not in low mappability
+giab-30x.segdups Segmental duplications
+giab-30x.notinsegdups Not in segmental duplications
+giab-30x.gccontent GC content ≤25% or ≥65%
+giab-30x.notingccontent GC content >25% and <65%
+giab-30x.lowcomplexity Low complexity
+giab-30x.notinlowcomplexity Not low complexity

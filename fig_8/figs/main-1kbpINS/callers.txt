@@ -1,0 +1,9 @@
+cutesv-1kbpINS #ff7f0e cuteSV wSEQ
+sniffles-1kbpINS #1f77b4 Sniffles wSEQ
+surveyor-denovo-1kbpINS #d62728 SurVeyor-denovo wSEQ
+surveyor-1kbpINS #2ca02c SurVeyor-cohort wSEQ
+
+cutesv-ignore_seq-1kbpINS - cuteSV woSEQ
+sniffles-ignore_seq-1kbpINS - Sniffles woSEQ
+surveyor-denovo-ignore_seq-1kbpINS - SurVeyor-denovo woSEQ
+surveyor-ignore_seq-1kbpINS - SurVeyor-cohort woSEQ

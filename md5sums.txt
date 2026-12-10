@@ -1,0 +1,14 @@
+c3e2516d8873a191579ed12c3531d48a  benchmark-data.tar
+f2f1edc73f9ee96288bd7042a3dc7f59  callsets-ara.tar
+8090cc3f99c5a5e337e3c66878fd5a69  callsets-bos_taurus.tar
+49edcff88acf4aeba248d3c98d048666  callsets-hg002-subsample.tar
+9d2c7665d15fb21e407baba8e1249c76  callsets-hg002.tar
+c4df6879469e9658b3855a097ffb4137  callsets-hgsvc3-clustered-regt.tar
+c93951a46a828a33e567e408ed588d87  callsets-hgsvc3-INStoDUP-regt.tar
+3e3a2f426d96a56ac6fc73f532232b1a  callsets-hgsvc3-regt.tar
+1289277225250d059199c4f2b1f73307  callsets-hgsvc3.tar
+838ce347b9d3ec82627df8ceb2127e84  callsets-mus_musculus.tar
+db4639cee6f0722a2a9e52de05f67aa9  callsets-nygc-regt.tar
+e185b5d48b1c2a091abfeee558fdb387  callsets-oryza_sativa.tar
+a05c80aa9a58d4e3dc251897647f72ed  figure-data.tar
+20ed657632fc3367e84b67765cc667c2  ref.tar

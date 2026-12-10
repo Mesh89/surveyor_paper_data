@@ -1,0 +1,10 @@
+pcr-free.alldifficultregions All difficult regions
+pcr-free.notinalldifficultregions Not in any difficult region
+pcr-free.lowmappabilityall Low mappability
+pcr-free.notinlowmappabilityall Not in low mappability
+pcr-free.segdups Segmental duplications
+pcr-free.notinsegdups Not in segmental duplications
+pcr-free.gccontent GC content ≤25% or ≥65%
+pcr-free.notingccontent GC content >25% and <65%
+pcr-free.lowcomplexity Low complexity
+pcr-free.notinlowcomplexity Not low complexity

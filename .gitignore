@@ -1,0 +1,9 @@
+callsets/
+benchmark-data/
+ref/
+SurVeyor-0.9/
+*.vcf.gz
+*.tbi
+*.tar
+*.part
+__pycache__/

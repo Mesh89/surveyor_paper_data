@@ -1,0 +1,3 @@
+giab-30x GIAB-30x
+pcr-plus PCR+
+pcr-free PCR-
