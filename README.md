@@ -63,3 +63,8 @@ non-reference allele (`bcftools +fill-tags input.vcf.gz -- -t AC,AN | bcftools v
   No separate script is provided for them.
 * Not reproducible from this package: Fig. 1 and Fig. S8 (drawings), Supplementary Table 6 (feature importances of the
   trained SurVeyor model) and Supplementary Table 8 (runtime measurements).
+
+## License
+
+The scripts in this repository are released under the GNU General Public License v3.0 (see `LICENSE`), the same
+license as SurVeyor.
